@@ -1,7 +1,14 @@
+# astra-drift-space-exploration
+
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/nazarakaylaa-jpg/astra-drift-space-exploration/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/nazarakaylaa-jpg/astra-drift-space-exploration/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 # ASTRA DRIFT — Voyage of the Wayfarer
 
 A complete, original 2D space exploration game for the make.fun
 "Make the best space exploration game" bounty (best-space-exploration-game-20261204-1200).
+Entered on [make.fun](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
 Fly the survey ship SS Wayfarer through the Solace sector: chart 7 planets,
 recover 3 lost relics, mine Ferrite, Helium-3 and Xenocrystals, sell cargo at
@@ -43,3 +50,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 - `game/src/main.js` — game loop, camera, HUD, mission state
 
 License: MIT.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=n57c1zpm&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
