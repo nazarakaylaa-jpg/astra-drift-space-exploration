@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASTRA DRIFT — Voyage of the Wayfarer</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="gameCanvas"></canvas>
+<div id="hud">
+  <div id="hudLeft">
+    <div id="gameTitle">ASTRA DRIFT <span>· SS WAYFARER · SOLACE SECTOR</span></div>
+    <div class="barRow"><span id="fuelText">FUEL 100</span><div class="bar"><div id="fuelBar" class="fill fuel"></div></div></div>
+    <div class="barRow"><span id="hullText">HULL 100</span><div class="bar"><div id="hullBar" class="fill hull"></div></div></div>
+  </div>
+  <div id="hudMid">
+    <div id="resourceRow">
+      <span class="res"><b>⛏ Ferrite</b> <i id="resFerrite">0 t</i></span>
+      <span class="res"><b>◐ Helium-3</b> <i id="resHelium">0 can</i></span>
+      <span class="res"><b>◆ Xenocrystal</b> <i id="resXeno">0 shard</i></span>
+      <span class="res"><b>▤ Survey Data</b> <i id="resData">0 pkt</i></span>
+    </div>
+    <div id="statusRow"><span id="creditsText">120 cr</span><span id="solText">SOL 1 / 12</span><span id="scoreText">SCORE 0</span></div>
+    <div id="discoverText">DISCOVERIES 0/7 PLANETS · 0/3 RELICS</div>
+  </div>
+  <div id="hudRight">
+    <div id="minimapTitle">SECTOR MAP</div>
+    <canvas id="minimapCanvas" width="220" height="160"></canvas>
+    <button id="muteButton">SOUND: ON</button>
+  </div>
+</div>
+<div id="objectives">
+  <div class="panelTitle">MISSION — CHART THE SOLACE SECTOR</div>
+  <ul id="objectiveList"></ul>
+</div>
+<div id="logPanel">
+  <div class="panelTitle">DISCOVERY LOG</div>
+  <ul id="logList"></ul>
+  <div id="hintText">WASD / arrows to fly · E scan · F dock · click a planet to auto-fly</div>
+</div>
+<div id="startOverlay">
+  <h1>ASTRA DRIFT</h1>
+  <p class="subtitle">Voyage of the Wayfarer — chart the Solace sector</p>
+  <p class="brief">Seven planets. Three lost relics. Twelve sols of fuel, nerve and luck.<br>
+  Fly with WASD or arrows, scan with E, dock with F, or click anywhere to auto-fly there.<br>
+  Mine ore in orbit, sell it at Outpost K-7, and bring the sector home on the map.</p>
+  <button id="launchButton">LAUNCH THE WAYFARER</button>
+  <p class="controls">WASD / ←↑↓→ thrust &amp; turn · SPACE brake · E scan · F dock / sell · M mute</p>
+</div>
+<div id="winBanner" class="banner hidden">
+  <h2>SECTOR CHARTED!</h2>
+  <p>All 7 planets mapped. All 3 relics recovered.<br>The Wayfarer sails home a legend.</p>
+</div>
+<div id="loseBanner" class="banner hidden">
+  <h2>MISSION LOST</h2>
+  <p>The sector keeps its secrets — for now.<br>Reload and fly again.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
